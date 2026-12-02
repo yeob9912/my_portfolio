@@ -6,26 +6,15 @@ Hi! I'm **Yehwala Obssi**, a passionate software developer dedicated to building
 
 ## 💻 Projects
 
-### 1. Simple Calculator
+### 1. FindBack — University Lost & Found
 
-**Type:** Web Application  
+**Type:** Full Stack Web Application  
 **Description:**  
-A simple calculator web application that performs basic arithmetic operations including addition, subtraction, multiplication, and division. Designed with a clean and intuitive interface for easy use.
+A web-based University Lost and Found Management System that helps students report lost and found items, search for missing belongings, submit ownership claims, and recover items through a secure verification process. Includes an administrative dashboard for managing reports, users, and claims.
 
-**Technologies:** HTML, CSS, JavaScript  
-**Demo:** [Live Demo](https://simple-calculator-livid-mu.vercel.app/)  
-**GitHub:** [View Code](https://github.com/yeob9912/simple_calculator)
-
----
-
-### 2. Temperature Converter
-
-**Description:**  
-A tool for converting temperatures between Celsius and Fahrenheit. Provides instant conversion with a user-friendly interface and clear visual feedback.
-
-**Technologies:** HTML, CSS, JavaScript  
-**Demo:** [Live Demo](https://temperature-conversion-wdp7.vercel.app/)  
-**GitHub:** [View Code](https://github.com/yeob9912/Temperature-conversion)
+**Technologies:** React, TypeScript, Node.js, Express, MongoDB  
+**Demo:** [Live Demo](https://findback-snowy.vercel.app)  
+**GitHub:** [View Code](https://github.com/yeob9912/Lost-and-found-system)
 
 ---
 

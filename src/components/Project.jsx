@@ -43,24 +43,14 @@ export default function Projects() {
       accent: "#a855f7"
     },
     {
-      title: "Simple Calculator",
-      type: "Web Application",
-      description: "A responsive calculator that performs basic arithmetic operations including addition, subtraction, multiplication, and division. Features a clean interface with error handling.",
-      demoLink: "https://simple-calculator-livid-mu.vercel.app/",
-      githubLink: "https://github.com/yeob9912/simple_calculator",
-      image: "/image.png",
-      technologies: ["HTML5", "CSS3", "JavaScript", "Responsive"],
-      accent: "#f59e0b"
-    },
-    {
-      title: "Temperature Converter",
-      type: "Utility Tool",
-      description: "A tool for converting temperatures between Celsius and Fahrenheit. Provides instant conversion with a user-friendly interface and clear visual feedback.",
-      demoLink: "https://temperature-conversion-wdp7.vercel.app/",
-      githubLink: "https://github.com/yeob9912/Temperature-conversion",
-      image: "/Screenshot 2026-02-04 214327(1).png",
-      technologies: ["HTML5", "CSS3", "JavaScript", "Real-Time"],
-      accent: "#ec4899"
+      title: "FindBack — Lost & Found",
+      type: "Full Stack Web Application",
+      description: "A web-based University Lost and Found Management System that helps students report lost and found items, search for missing belongings, submit ownership claims, and recover items through a secure verification process. Includes an administrative dashboard for managing reports, users, and claims.",
+      demoLink: "https://findback-snowy.vercel.app",
+      githubLink: "https://github.com/yeob9912/Lost-and-found-system",
+      image: "/findback.jpg",
+      technologies: ["React", "TypeScript", "Node.js", "Express", "MongoDB"],
+      accent: "#10b981"
     }
   ];
 
